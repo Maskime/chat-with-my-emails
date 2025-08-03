@@ -1,0 +1,17 @@
+# Chat with My Emails - Project Entry Point
+
+print("Chat with My Emails")
+print("===================")
+print()
+print("This project structure has been set up!")
+print()
+print("Next steps:")
+print("1. Set up your environment variables in backend/.env")
+print("2. Start the services with: docker-compose up -d")
+print("3. Run database migrations: cd backend && alembic upgrade head") 
+print("4. Start development servers separately if needed")
+print()
+print("Backend: cd backend && uvicorn app.main:app --reload")
+print("Frontend: cd frontend && npm run dev")
+print()
+print("See CLAUDE.md for detailed development instructions.")
